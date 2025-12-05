@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Critical Resource Hints: Establish early connections (must be at top for maximum benefit) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="modulepreload" href="/src/main.js" crossorigin />
+    <link rel="preload" as="style" href="/src/style.css" />
+
+    <!-- Primary Meta Tags -->
+    <title>Legal Crest - Legal Marketing Studio | Strategic Legal Marketing Solutions</title>
+    <meta name="title" content="Legal Crest - Legal Marketing Studio | Strategic Legal Marketing Solutions" />
+    <meta name="description" content="Elite legal marketing studio specializing in regulatory strategy, litigation campaigns, deal velocity, crisis management, and thought leadership for Am Law 100 firms and boutiques." />
+    <meta name="keywords" content="legal marketing, law firm marketing, litigation campaigns, legal strategy, crisis management, thought leadership, legal services marketing" />
+    <meta name="author" content="Legal Crest" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://legalcrest.com/" />
+
+    <!-- Preload Critical Fonts (async, non-render-blocking) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=optional" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=optional" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=optional" />
+    </noscript>
+    <style>
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #0f172a;
+        color: #f8fafc;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+        text-rendering: optimizeLegibility;
+      }
+      .page-shell {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.5rem clamp(1.25rem, 4vw, 3rem);
+        background: rgba(15, 23, 42, 0.9);
+        backdrop-filter: blur(18px);
+      }
+      .hero {
+        padding: clamp(2rem, 6vw, 4rem) clamp(1.5rem, 6vw, 4rem);
+      }
+      .hero-grid {
+        display: grid;
+        gap: 1.75rem;
+      }
+      @media (min-width: 900px) {
+        .hero-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          align-items: start;
+        }
+      }
+      .btn {
+        border-radius: 999px;
+        padding: 0.85rem 1.8rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        transition: transform 0.2s ease;
+      }
+      .btn.primary {
+        background: linear-gradient(135deg, #06b6d4 0%, #a855f7 100%);
+        color: #0f172a;
+        border: none;
+      }
+      .btn.primary:active {
+        transform: scale(0.98);
+      }
+    </style>
+    <link
+      rel="preload"
+      as="image"
+      href="/src/assets/images/hero/lawyer-professional-new.jpg"
+      imagesrcset="/src/assets/images/hero/lawyer-professional-new.webp 1x, /src/assets/images/hero/lawyer-professional-new.jpg 2x"
+      imagesizes="(min-width: 1024px) 45vw, 100vw"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/src/assets/high-court.webp"
+      imagesrcset="/src/assets/high-court.webp 1x, /src/assets/high-court.jpg 2x"
+      imagesizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
+      fetchpriority="high"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://legalcrest.com/" />
+    <meta property="og:title" content="Legal Crest - Legal Marketing Studio" />
+    <meta property="og:description" content="Demand architecture and reputation stewardship for Am Law 100, elite boutiques, and in-house teams that need measurable momentum across every jurisdiction." />
+    <meta property="og:image" content="https://legalcrest.com/og-image.jpg" />
+    <meta property="og:site_name" content="Legal Crest" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://legalcrest.com/" />
+    <meta property="twitter:title" content="Legal Crest - Legal Marketing Studio" />
+    <meta property="twitter:description" content="Strategic legal marketing solutions for elite law firms and in-house teams." />
+    <meta property="twitter:image" content="https://legalcrest.com/og-image.jpg" />
+
+    <!-- Favicon - Legal Crest Logo -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.svg" />
+    <link rel="mask-icon" href="/favicon.svg" color="#06b6d4" />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Legal Crest",
+      "description": "Elite legal marketing studio specializing in regulatory strategy, litigation campaigns, deal velocity, crisis management, and thought leadership for Am Law 100 firms and boutiques.",
+      "url": "https://legalcrest.com",
+      "logo": "https://legalcrest.com/favicon.svg",
+      "telephone": "+1-332-555-7180",
+      "email": "intake@legalcrest.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New York",
+        "addressCountry": "US"
+      },
+      "areaServed": "Worldwide",
+      "sameAs": [
+        "https://linkedin.com/company/legalcrest",
+        "https://twitter.com/legalcrest"
+      ],
+      "priceRange": "$$$$",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Marketing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Regulatory Strategy & Board Advisory"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Market-Making Litigation Campaigns"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deal Velocity & Transaction Enablement"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Crisis Management & Reputation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Thought Leadership & Media Authority"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
